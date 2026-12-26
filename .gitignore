@@ -1,0 +1,10 @@
+.venv/
+work/
+__pycache__/
+*.pyc
+*.blend1
+*.tmp
+.DS_Store
+Thumbs.db
+Kaiser-Sim-Workstation-01.zip
+

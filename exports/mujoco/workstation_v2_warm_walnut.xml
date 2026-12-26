@@ -1,0 +1,337 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="v2_warm_walnut">
+  <compiler angle="radian" inertiafromgeom="false" autolimits="true" />
+  <option timestep="0.002" integrator="implicitfast" gravity="0 0 -9.81" cone="elliptic" iterations="70" tolerance="1e-10" />
+  <visual>
+    <global offwidth="960" offheight="720" />
+    <headlight ambient=".42 .43 .46" diffuse=".64 .62 .59" />
+  </visual>
+  <asset>
+    <mesh name="v2_warm_walnut_workstation_Carbon_elastomer" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Carbon_elastomer.obj" />
+    <mesh name="v2_warm_walnut_workstation_Chassis" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Chassis.obj" />
+    <mesh name="v2_warm_walnut_workstation_Composite" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Composite.obj" />
+    <mesh name="v2_warm_walnut_workstation_Edge_alloy" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Edge_alloy.obj" />
+    <mesh name="v2_warm_walnut_workstation_Flue_steel" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Flue_steel.obj" />
+    <mesh name="v2_warm_walnut_workstation_Satin_nickel" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Satin_nickel.obj" />
+    <mesh name="v2_warm_walnut_workstation_Shell" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Shell.obj" />
+    <mesh name="v2_warm_walnut_workstation_Vitreous_enamel" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Vitreous_enamel.obj" />
+    <mesh name="v2_warm_walnut_workstation_Radiant_element" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Radiant_element.obj" />
+    <mesh name="v2_warm_walnut_workstation_Ivory_slip" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Ivory_slip.obj" />
+    <mesh name="v2_warm_walnut_workstation_Quartz" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Quartz.obj" />
+    <mesh name="v2_warm_walnut_workstation_Panel_lens" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Panel_lens.obj" />
+    <mesh name="v2_warm_walnut_workstation_Amber_LED" file="../urdf/meshes/visual/v2_warm_walnut_workstation_Amber_LED.obj" />
+    <mesh name="v2_warm_walnut_oven_door_Shell" file="../urdf/meshes/visual/v2_warm_walnut_oven_door_Shell.obj" />
+    <mesh name="v2_warm_walnut_oven_door_Edge_alloy" file="../urdf/meshes/visual/v2_warm_walnut_oven_door_Edge_alloy.obj" />
+    <mesh name="v2_warm_walnut_oven_door_Low_iron_glass" file="../urdf/meshes/visual/v2_warm_walnut_oven_door_Low_iron_glass.obj" />
+    <mesh name="v2_warm_walnut_oven_door_Flue_steel" file="../urdf/meshes/visual/v2_warm_walnut_oven_door_Flue_steel.obj" />
+    <mesh name="v2_warm_walnut_oven_rack_Satin_nickel" file="../urdf/meshes/visual/v2_warm_walnut_oven_rack_Satin_nickel.obj" />
+    <mesh name="v2_warm_walnut_upper_drawer_Satin_nickel" file="../urdf/meshes/visual/v2_warm_walnut_upper_drawer_Satin_nickel.obj" />
+    <mesh name="v2_warm_walnut_upper_drawer_Carbon_elastomer" file="../urdf/meshes/visual/v2_warm_walnut_upper_drawer_Carbon_elastomer.obj" />
+    <mesh name="v2_warm_walnut_upper_drawer_Chassis" file="../urdf/meshes/visual/v2_warm_walnut_upper_drawer_Chassis.obj" />
+    <mesh name="v2_warm_walnut_upper_drawer_Apron" file="../urdf/meshes/visual/v2_warm_walnut_upper_drawer_Apron.obj" />
+    <mesh name="v2_warm_walnut_upper_drawer_Edge_alloy" file="../urdf/meshes/visual/v2_warm_walnut_upper_drawer_Edge_alloy.obj" />
+    <mesh name="v2_warm_walnut_lower_drawer_Satin_nickel" file="../urdf/meshes/visual/v2_warm_walnut_lower_drawer_Satin_nickel.obj" />
+    <mesh name="v2_warm_walnut_lower_drawer_Carbon_elastomer" file="../urdf/meshes/visual/v2_warm_walnut_lower_drawer_Carbon_elastomer.obj" />
+    <mesh name="v2_warm_walnut_lower_drawer_Chassis" file="../urdf/meshes/visual/v2_warm_walnut_lower_drawer_Chassis.obj" />
+    <mesh name="v2_warm_walnut_lower_drawer_Apron" file="../urdf/meshes/visual/v2_warm_walnut_lower_drawer_Apron.obj" />
+    <mesh name="v2_warm_walnut_lower_drawer_Edge_alloy" file="../urdf/meshes/visual/v2_warm_walnut_lower_drawer_Edge_alloy.obj" />
+    <mesh name="v2_warm_walnut_knob_temperature_Edge_alloy" file="../urdf/meshes/visual/v2_warm_walnut_knob_temperature_Edge_alloy.obj" />
+    <mesh name="v2_warm_walnut_knob_temperature_Satin_nickel" file="../urdf/meshes/visual/v2_warm_walnut_knob_temperature_Satin_nickel.obj" />
+    <mesh name="v2_warm_walnut_knob_temperature_Amber_LED" file="../urdf/meshes/visual/v2_warm_walnut_knob_temperature_Amber_LED.obj" />
+    <mesh name="v2_warm_walnut_knob_mode_Edge_alloy" file="../urdf/meshes/visual/v2_warm_walnut_knob_mode_Edge_alloy.obj" />
+    <mesh name="v2_warm_walnut_knob_mode_Satin_nickel" file="../urdf/meshes/visual/v2_warm_walnut_knob_mode_Satin_nickel.obj" />
+    <mesh name="v2_warm_walnut_knob_mode_Amber_LED" file="../urdf/meshes/visual/v2_warm_walnut_knob_mode_Amber_LED.obj" />
+    <mesh name="v2_warm_walnut_knob_timer_Edge_alloy" file="../urdf/meshes/visual/v2_warm_walnut_knob_timer_Edge_alloy.obj" />
+    <mesh name="v2_warm_walnut_knob_timer_Satin_nickel" file="../urdf/meshes/visual/v2_warm_walnut_knob_timer_Satin_nickel.obj" />
+    <mesh name="v2_warm_walnut_knob_timer_Amber_LED" file="../urdf/meshes/visual/v2_warm_walnut_knob_timer_Amber_LED.obj" />
+    <mesh name="v2_warm_walnut_prop_ceramic_mug_Stoneware" file="../urdf/meshes/visual/v2_warm_walnut_prop_ceramic_mug_Stoneware.obj" />
+    <mesh name="v2_warm_walnut_prop_ceramic_mug_Ivory_slip" file="../urdf/meshes/visual/v2_warm_walnut_prop_ceramic_mug_Ivory_slip.obj" />
+    <mesh name="v2_warm_walnut_prop_thermal_carafe_Satin_nickel" file="../urdf/meshes/visual/v2_warm_walnut_prop_thermal_carafe_Satin_nickel.obj" />
+    <mesh name="v2_warm_walnut_prop_thermal_carafe_Carbon_elastomer" file="../urdf/meshes/visual/v2_warm_walnut_prop_thermal_carafe_Carbon_elastomer.obj" />
+    <mesh name="v2_warm_walnut_prop_spice_jar_Low_iron_glass" file="../urdf/meshes/visual/v2_warm_walnut_prop_spice_jar_Low_iron_glass.obj" />
+    <mesh name="v2_warm_walnut_prop_spice_jar_Oiled_walnut" file="../urdf/meshes/visual/v2_warm_walnut_prop_spice_jar_Oiled_walnut.obj" />
+    <mesh name="v2_warm_walnut_prop_spice_jar_Carbon_elastomer" file="../urdf/meshes/visual/v2_warm_walnut_prop_spice_jar_Carbon_elastomer.obj" />
+    <mesh name="v2_warm_walnut_prop_spice_jar_Smoked_paprika" file="../urdf/meshes/visual/v2_warm_walnut_prop_spice_jar_Smoked_paprika.obj" />
+    <mesh name="v2_warm_walnut_prop_spice_jar_Seeds" file="../urdf/meshes/visual/v2_warm_walnut_prop_spice_jar_Seeds.obj" />
+  </asset>
+  <worldbody>
+    <light pos="-1 -1 2.4" dir=".5 .5 -1" castshadow="false" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Carbon_elastomer" rgba="0.145710944 0.1561022082 0.1805688341 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Chassis" rgba="0.3472429318 0.2339044496 0.1876121302 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Composite" rgba="0.9393311133 0.8629527236 0.7514280983 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Edge_alloy" rgba="0.8229757716 0.8389475762 0.8229757716 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Flue_steel" rgba="0.4410308595 0.4714170947 0.5057974489 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Satin_nickel" rgba="0.7672804007 0.7831600606 0.7990665692 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Shell" rgba="0.9595188184 0.8990646419 0.791109966 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Vitreous_enamel" rgba="0.1081666254 0.1183120562 0.1526318516 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Radiant_element" rgba="1 0.4032933943 0.1595790104 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Ivory_slip" rgba="1 0.947401912 0.8549447296 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Quartz" rgba="1 0.8509430974 0.6256556766 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Panel_lens" rgba="0.07823115585 0.09809997737 0.1285305852 1" group="2" contype="0" conaffinity="0" />
+    <geom type="mesh" mesh="v2_warm_walnut_workstation_Amber_LED" rgba="1 0.7356036438 0.4372445748 1" group="2" contype="0" conaffinity="0" />
+    <geom type="box" name="workstation_000" pos="0 0.01 0.047" size="0.493 0.257 0.043" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_001" pos="-0.45 -0.224 0.002" size="0.02 0.02 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_002" pos="-0.45 0.224 0.002" size="0.02 0.02 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_003" pos="-0.518 0.014 0.439" size="0.01 0.286 0.349" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_004" pos="0.45 -0.224 0.002" size="0.02 0.02 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_005" pos="0.45 0.224 0.002" size="0.02 0.02 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_006" pos="0.518 0.014 0.439" size="0.01 0.286 0.349" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_007" pos="0 0.014 0.1" size="0.508 0.286 0.01" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_008" pos="0 0.291 0.449" size="0.508 0.009 0.339" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_009" pos="0 0.005 0.439" size="0.508 0.277 0.008" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_010" pos="0 0.005 0.779" size="0.508 0.277 0.009" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_011" pos="0 0 0.804" size="0.54 0.31 0.016" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_012" pos="0 0.297 0.95" size="0.54 0.013 0.13" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_013" pos="-0.503 0.001 0.575" size="0.005 0.263 0.023" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_014" pos="-0.495 0.001 0.555" size="0.003 0.263 0.0025" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_015" pos="-0.495 0.001 0.595" size="0.003 0.263 0.0025" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_016" pos="0.503 0.001 0.575" size="0.005 0.263 0.023" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_017" pos="0.495 0.001 0.555" size="0.003 0.263 0.0025" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_018" pos="0.495 0.001 0.595" size="0.003 0.263 0.0025" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_019" pos="-0.503 0.001 0.225" size="0.005 0.263 0.023" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_020" pos="-0.495 0.001 0.205" size="0.003 0.263 0.0025" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_021" pos="-0.495 0.001 0.245" size="0.003 0.263 0.0025" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_022" pos="0.503 0.001 0.225" size="0.005 0.263 0.023" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_023" pos="0.495 0.001 0.205" size="0.003 0.263 0.0025" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_024" pos="0.495 0.001 0.245" size="0.003 0.263 0.0025" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_025" pos="-0.421 -0.128 0.832" size="0.015 0.015 0.012" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_026" pos="-0.421 0.128 0.832" size="0.015 0.015 0.012" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_027" pos="-0.053 -0.128 0.832" size="0.015 0.015 0.012" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_028" pos="-0.053 0.128 0.832" size="0.015 0.015 0.012" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_029" pos="-0.237 -0.007 0.849" size="0.22 0.162 0.005" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_030" pos="-0.237 -0.175 0.846" size="0.2155 0.006 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_031" pos="-0.237 -0.007 1.104" size="0.22 0.162 0.006" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_032" pos="-0.237 0.151 0.976" size="0.22 0.004 0.122" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_033" pos="-0.454 -0.115 0.976" size="0.003 0.054 0.122" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_034" pos="-0.454 0.139 0.976" size="0.003 0.008 0.122" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_035" pos="-0.454 0.035 0.893" size="0.003 0.096 0.039" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_036" pos="-0.454 0.035 1.069" size="0.003 0.096 0.029" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_037" pos="-0.454 0.035 0.9355" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_038" pos="-0.454 0.035 0.9465" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_039" pos="-0.454 0.035 0.9575" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_040" pos="-0.454 0.035 0.9685" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_041" pos="-0.454 0.035 0.9795" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_042" pos="-0.454 0.035 0.9905" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_043" pos="-0.454 0.035 1.0015" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_044" pos="-0.454 0.035 1.0125" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_045" pos="-0.454 0.035 1.0235" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_046" pos="-0.454 0.035 1.0345" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_047" pos="-0.447 0.035 0.985" size="0.0015 0.102 0.0625" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_048" pos="-0.02 -0.115 0.976" size="0.003 0.054 0.122" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_049" pos="-0.02 0.139 0.976" size="0.003 0.008 0.122" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_050" pos="-0.02 0.035 0.893" size="0.003 0.096 0.039" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_051" pos="-0.02 0.035 1.069" size="0.003 0.096 0.029" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_052" pos="-0.02 0.035 0.9355" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_053" pos="-0.02 0.035 0.9465" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_054" pos="-0.02 0.035 0.9575" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_055" pos="-0.02 0.035 0.9685" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_056" pos="-0.02 0.035 0.9795" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_057" pos="-0.02 0.035 0.9905" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_058" pos="-0.02 0.035 1.0015" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_059" pos="-0.02 0.035 1.0125" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_060" pos="-0.02 0.035 1.0235" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_061" pos="-0.02 0.035 1.0345" size="0.003 0.096 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_062" pos="-0.027 0.035 0.985" size="0.0015 0.102 0.0625" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_063" pos="-0.277 -0.011 0.863" size="0.162 0.158 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_064" pos="-0.277 -0.011 1.089" size="0.162 0.158 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_065" pos="-0.437 -0.011 0.976" size="0.002 0.158 0.111" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_066" pos="-0.117 -0.011 0.976" size="0.002 0.158 0.111" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_067" pos="-0.277 0.145 0.976" size="0.158 0.002 0.111" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_068" pos="-0.429 -0.014 0.872" size="0.006 0.145 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_069" pos="-0.429 -0.014 0.954" size="0.006 0.145 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_070" pos="-0.429 -0.014 1.013" size="0.006 0.145 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_071" pos="-0.125 -0.014 0.872" size="0.006 0.145 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_072" pos="-0.125 -0.014 0.954" size="0.006 0.145 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_073" pos="-0.125 -0.014 1.013" size="0.006 0.145 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_074" pos="-0.277 -0.013 0.875" size="0.155 0.143 0.001" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_075" pos="-0.431 -0.013 0.88" size="0.001 0.143 0.004" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_076" pos="-0.277 -0.155 0.88" size="0.153 0.001 0.004" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_077" pos="-0.123 -0.013 0.88" size="0.001 0.143 0.004" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_078" pos="-0.277 0.129 0.88" size="0.153 0.001 0.004" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_079" pos="-0.277 -0.158 0.88" size="0.065 0.002 0.003" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_080" pos="-0.277 0.1345 0.979" size="0.0675 0.0085 0.0685" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_081" pos="-0.414 -0.005 0.898" size="0.0035 0.1275 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_082" pos="-0.3815 -0.133 0.898" size="0.032 0.0035 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_083" pos="-0.349 -0.0175 0.898" size="0.0035 0.115 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_084" pos="-0.313 0.098 0.898" size="0.0355 0.0035 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_085" pos="-0.277 -0.0175 0.898" size="0.0035 0.115 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_086" pos="-0.241 -0.133 0.898" size="0.0355 0.0035 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_087" pos="-0.205 -0.0175 0.898" size="0.0035 0.115 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_088" pos="-0.173 0.098 0.898" size="0.0315 0.0035 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_089" pos="-0.141 0.1105 0.898" size="0.0035 0.012 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_090" pos="-0.414 -0.005 1.064" size="0.0035 0.1275 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_091" pos="-0.3815 -0.133 1.064" size="0.032 0.0035 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_092" pos="-0.349 -0.0175 1.064" size="0.0035 0.115 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_093" pos="-0.313 0.098 1.064" size="0.0355 0.0035 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_094" pos="-0.277 -0.0175 1.064" size="0.0035 0.115 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_095" pos="-0.241 -0.133 1.064" size="0.0355 0.0035 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_096" pos="-0.205 -0.0175 1.064" size="0.0035 0.115 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_097" pos="-0.173 0.098 1.064" size="0.0315 0.0035 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_098" pos="-0.141 0.1105 1.064" size="0.0035 0.012 0.0035" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <geom type="box" name="workstation_099" pos="-0.062 -0.181 0.9805" size="0.04 0.012 0.1235" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    <body name="oven_door" pos="-0.277 -0.183 0.86">
+      <inertial mass="1.56" pos="0 -0.005 0.129" diaginertia="0.032 0.048 0.018" />
+      <joint name="oven_door_joint" type="hinge" axis="1 0 0" range="0 1.43" damping="3.5" solreflimit=".005 1" />
+      <geom type="mesh" mesh="v2_warm_walnut_oven_door_Shell" rgba="0.9595188184 0.8990646419 0.791109966 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_oven_door_Edge_alloy" rgba="0.8229757716 0.8389475762 0.8229757716 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_oven_door_Low_iron_glass" rgba="0.9352978938 0.9797419774 0.9918926618 0.23" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_oven_door_Flue_steel" rgba="0.4410308595 0.4714170947 0.5057974489 1" group="2" contype="0" conaffinity="0" />
+      <geom type="box" name="oven_door_000" pos="-0.1585 0 0.1205" size="0.0155 0.011 0.1235" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_door_001" pos="0 0 0.0125" size="0.143 0.011 0.0155" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_door_002" pos="0.1585 0 0.1205" size="0.0155 0.011 0.1235" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_door_003" pos="0 0 0.2285" size="0.143 0.011 0.0155" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_door_004" pos="0 0.007 0.1205" size="0.144 0.002 0.0925" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_door_005" pos="0 -0.008 0.1205" size="0.144 0.002 0.0925" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_door_006" pos="0 -0.012 0.1205" size="0.005 0.0015 0.0925" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_door_007" pos="0 -0.041 0.227" size="0.134 0.008 0.0085" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_door_008" pos="-0.129 -0.022 0.227" size="0.0075 0.011 0.0075" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_door_009" pos="0.129 -0.022 0.227" size="0.0075 0.011 0.0075" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    </body>
+    <body name="oven_rack" pos="-0.277 -0.018 0.958">
+      <inertial mass="0.46" pos="0 0 0" diaginertia="0.003 0.004 0.007" />
+      <joint name="oven_rack_joint" type="slide" axis="0 -1 0" range="0 0.16" damping="29" solreflimit=".005 1" />
+      <geom type="mesh" mesh="v2_warm_walnut_oven_rack_Satin_nickel" rgba="0.7672804007 0.7831600606 0.7990665692 1" group="2" contype="0" conaffinity="0" />
+      <geom type="box" name="oven_rack_000" pos="-0.152 0 0" size="0.002 0.14 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_001" pos="0 -0.138 0" size="0.15 0.002 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_002" pos="0.152 0 0" size="0.002 0.14 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_003" pos="0 0.138 0" size="0.15 0.002 0.002" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_004" pos="-0.14 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_005" pos="-0.126 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_006" pos="-0.112 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_007" pos="-0.098 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_008" pos="-0.084 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_009" pos="-0.07 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_010" pos="-0.056 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_011" pos="-0.042 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_012" pos="-0.028 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_013" pos="-0.014 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_014" pos="0 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_015" pos="0.014 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_016" pos="0.028 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_017" pos="0.042 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_018" pos="0.056 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_019" pos="0.07 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_020" pos="0.084 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_021" pos="0.098 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_022" pos="0.112 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_023" pos="0.126 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="oven_rack_024" pos="0.14 0 0.003300003052" size="0.0013 0.14 0.0013" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    </body>
+    <body name="upper_drawer" pos="0 -0.275 0.61">
+      <inertial mass="10" pos="0 0.186 -0.03" diaginertia="0.54 1.01 1.36" />
+      <joint name="upper_drawer_joint" type="slide" axis="0 -1 0" range="0 0.26" damping="350" solreflimit=".005 1" />
+      <geom type="mesh" mesh="v2_warm_walnut_upper_drawer_Satin_nickel" rgba="0.7672804007 0.7831600606 0.7990665692 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_upper_drawer_Carbon_elastomer" rgba="0.145710944 0.1561022082 0.1805688341 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_upper_drawer_Chassis" rgba="0.3472429318 0.2339044496 0.1876121302 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_upper_drawer_Apron" rgba="0.6686719369 0.4638047851 0.325026061 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_upper_drawer_Edge_alloy" rgba="0.8229757716 0.8389475762 0.8229757716 1" group="2" contype="0" conaffinity="0" />
+      <geom type="box" name="upper_drawer_000" pos="-0.491 0.27 -0.035" size="0.006 0.263 0.0155" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_001" pos="0.491 0.27 -0.035" size="0.006 0.263 0.0155" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_002" pos="0 0.266 -0.127" size="0.485 0.266 0.008" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_003" pos="-0.477 0.266 -0.005" size="0.008 0.266 0.114" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_004" pos="0.477 0.266 -0.005" size="0.008 0.266 0.114" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_005" pos="0 0.008 -0.005" size="0.469 0.008 0.114" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_006" pos="0 0.524 -0.005" size="0.469 0.008 0.114" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_007" pos="0 -0.0075 0" size="0.524 0.0075 0.17" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_008" pos="0 -0.019 0" size="0.51 0.004 0.167" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_009" pos="0 -0.056 0.105" size="0.134 0.0065 0.008" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_010" pos="-0.131 -0.03625 0.105" size="0.007 0.01325 0.007" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="upper_drawer_011" pos="0.131 -0.03625 0.105" size="0.007 0.01325 0.007" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    </body>
+    <body name="lower_drawer" pos="0 -0.275 0.26">
+      <inertial mass="10" pos="0 0.186 -0.03" diaginertia="0.54 1.01 1.36" />
+      <joint name="lower_drawer_joint" type="slide" axis="0 -1 0" range="0 0.26" damping="350" solreflimit=".005 1" />
+      <geom type="mesh" mesh="v2_warm_walnut_lower_drawer_Satin_nickel" rgba="0.7672804007 0.7831600606 0.7990665692 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_lower_drawer_Carbon_elastomer" rgba="0.145710944 0.1561022082 0.1805688341 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_lower_drawer_Chassis" rgba="0.3472429318 0.2339044496 0.1876121302 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_lower_drawer_Apron" rgba="0.6686719369 0.4638047851 0.325026061 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_lower_drawer_Edge_alloy" rgba="0.8229757716 0.8389475762 0.8229757716 1" group="2" contype="0" conaffinity="0" />
+      <geom type="box" name="lower_drawer_000" pos="-0.491 0.27 -0.035" size="0.006 0.263 0.0155" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_001" pos="0.491 0.27 -0.035" size="0.006 0.263 0.0155" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_002" pos="0 0.266 -0.127" size="0.485 0.266 0.008" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_003" pos="-0.477 0.266 -0.005" size="0.008 0.266 0.114" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_004" pos="0.477 0.266 -0.005" size="0.008 0.266 0.114" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_005" pos="0 0.008 -0.005" size="0.469 0.008 0.114" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_006" pos="0 0.524 -0.005" size="0.469 0.008 0.114" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_007" pos="0 -0.0075 0" size="0.524 0.0075 0.17" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_008" pos="0 -0.019 0" size="0.51 0.004 0.167" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_009" pos="0 -0.056 0.105" size="0.134 0.0065 0.008" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_010" pos="-0.131 -0.03625 0.105" size="0.007 0.01325 0.007" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="lower_drawer_011" pos="0.131 -0.03625 0.105" size="0.007 0.01325 0.007" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    </body>
+    <body name="knob_temperature" pos="-0.062 -0.188 1.016">
+      <inertial mass="0.078" pos="0 -0.009 0" diaginertia="1.4e-05 1.8e-05 1.4e-05" />
+      <joint name="knob_temperature_joint" type="hinge" axis="0 -1 0" range="0 4.71239" damping="0.006" solreflimit=".005 1" />
+      <geom type="mesh" mesh="v2_warm_walnut_knob_temperature_Edge_alloy" rgba="0.8229757716 0.8389475762 0.8229757716 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_knob_temperature_Satin_nickel" rgba="0.7672804007 0.7831600606 0.7990665692 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_knob_temperature_Amber_LED" rgba="1 0.7356036438 0.4372445748 1" group="2" contype="0" conaffinity="0" />
+      <geom type="cylinder" name="knob_temperature_000" pos="0 -0.021 0" size="0.019 0.0095" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" quat=".707106781 .707106781 0 0" />
+    </body>
+    <body name="knob_mode" pos="-0.062 -0.188 0.951">
+      <inertial mass="0.078" pos="0 -0.009 0" diaginertia="1.4e-05 1.8e-05 1.4e-05" />
+      <joint name="knob_mode_joint" type="hinge" axis="0 -1 0" range="0 4.71239" damping="0.006" solreflimit=".005 1" />
+      <geom type="mesh" mesh="v2_warm_walnut_knob_mode_Edge_alloy" rgba="0.8229757716 0.8389475762 0.8229757716 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_knob_mode_Satin_nickel" rgba="0.7672804007 0.7831600606 0.7990665692 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_knob_mode_Amber_LED" rgba="1 0.7356036438 0.4372445748 1" group="2" contype="0" conaffinity="0" />
+      <geom type="cylinder" name="knob_mode_000" pos="0 -0.021 0" size="0.019 0.0095" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" quat=".707106781 .707106781 0 0" />
+    </body>
+    <body name="knob_timer" pos="-0.062 -0.188 0.886">
+      <inertial mass="0.078" pos="0 -0.009 0" diaginertia="1.4e-05 1.8e-05 1.4e-05" />
+      <joint name="knob_timer_joint" type="hinge" axis="0 -1 0" range="0 4.71239" damping="0.006" solreflimit=".005 1" />
+      <geom type="mesh" mesh="v2_warm_walnut_knob_timer_Edge_alloy" rgba="0.8229757716 0.8389475762 0.8229757716 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_knob_timer_Satin_nickel" rgba="0.7672804007 0.7831600606 0.7990665692 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_knob_timer_Amber_LED" rgba="1 0.7356036438 0.4372445748 1" group="2" contype="0" conaffinity="0" />
+      <geom type="cylinder" name="knob_timer_000" pos="0 -0.021 0" size="0.019 0.0095" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" quat=".707106781 .707106781 0 0" />
+    </body>
+    <body name="prop_ceramic_mug" pos="0.152 -0.136 0.82">
+      <inertial mass="0.30163265437241865" pos="0.006079971832 7.86510863e-12 0.03964859336" diaginertia="0.0004493792086 0.0005561665753 0.0004674917972" />
+      <freejoint name="prop_ceramic_mug_joint" />
+      <geom type="mesh" mesh="v2_warm_walnut_prop_ceramic_mug_Stoneware" rgba="0.5751355785 0.6765183583 0.5712642985 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_prop_ceramic_mug_Ivory_slip" rgba="1 0.947401912 0.8549447296 1" group="2" contype="0" conaffinity="0" />
+      <geom type="cylinder" name="prop_ceramic_mug_000" pos="0 0 0.048" size="0.041 0.048" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_ceramic_mug_001" pos="0.054 0 0.022" size="0.0135 0.006 0.0055" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_ceramic_mug_002" pos="0.054 0 0.076" size="0.0135 0.006 0.0055" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_ceramic_mug_003" pos="0.072 0 0.054" size="0.0055 0.006 0.022" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    </body>
+    <body name="prop_thermal_carafe" pos="0.284 0.062 0.82">
+      <inertial mass="0.641887498117207" pos="-0.004020852128 9.581727012e-12 0.08740552266" diaginertia="0.003144634359 0.00431436012 0.002226759487" />
+      <freejoint name="prop_thermal_carafe_joint" />
+      <geom type="mesh" mesh="v2_warm_walnut_prop_thermal_carafe_Satin_nickel" rgba="0.7672804007 0.7831600606 0.7990665692 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_prop_thermal_carafe_Carbon_elastomer" rgba="0.145710944 0.1561022082 0.1805688341 1" group="2" contype="0" conaffinity="0" />
+      <geom type="cylinder" name="prop_thermal_carafe_000" pos="0 0 0.024" size="0.055 0.024" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="cylinder" name="prop_thermal_carafe_001" pos="0 0 0.104" size="0.049 0.056" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="cylinder" name="prop_thermal_carafe_002" pos="0 0 0.177" size="0.035 0.017" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_003" pos="0.043 0 0.202" size="0.028 0.009 0.003" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_004" pos="0.092 0 0.112" size="0.0085 0.009 0.06" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_005" pos="0.068 0 0.047" size="0.0175 0.0085 0.0075" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_006" pos="0.068 0 0.18" size="0.0175 0.0085 0.0075" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_007" pos="-0.068 0 0.041" size="0.012 0.007 0.007" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_008" pos="-0.09 0 0.057" size="0.007 0.007 0.012" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_009" pos="-0.098 0 0.081" size="0.007 0.007 0.012" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_010" pos="-0.102 0 0.106" size="0.007 0.007 0.012" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_011" pos="-0.107 0 0.131" size="0.007 0.007 0.012" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_012" pos="-0.116 0 0.154" size="0.007 0.007 0.012" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="box" name="prop_thermal_carafe_013" pos="-0.136 0 0.172" size="0.012 0.007 0.007" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    </body>
+    <body name="prop_spice_jar" pos="0.411 -0.092 0.82">
+      <inertial mass="0.31258174032367614" pos="9.448997283e-07 5.458856704e-08 0.04678709211" diaginertia="0.0004892636462 0.0004892863269 0.0002264604312" />
+      <freejoint name="prop_spice_jar_joint" />
+      <geom type="mesh" mesh="v2_warm_walnut_prop_spice_jar_Low_iron_glass" rgba="0.9352978938 0.9797419774 0.9918926618 0.23" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_prop_spice_jar_Oiled_walnut" rgba="0.6922339107 0.4486115374 0.2919392077 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_prop_spice_jar_Carbon_elastomer" rgba="0.145710944 0.1561022082 0.1805688341 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_prop_spice_jar_Smoked_paprika" rgba="0.5751355785 0.2374993938 0.1183120562 1" group="2" contype="0" conaffinity="0" />
+      <geom type="mesh" mesh="v2_warm_walnut_prop_spice_jar_Seeds" rgba="0.9272357818 0.6061830444 0.2736897113 1" group="2" contype="0" conaffinity="0" />
+      <geom type="cylinder" name="prop_spice_jar_000" pos="0 0 0.043" size="0.034 0.043" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom type="cylinder" name="prop_spice_jar_001" pos="0 0 0.101" size="0.032 0.015" group="3" rgba="0 0 0 0" friction=".68 .005 .001" solref=".006 1" solimp=".95 .99 .001" />
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="oven_door" joint="oven_door_joint" kp="95" ctrlrange="0 1.43" />
+    <position name="oven_rack" joint="oven_rack_joint" kp="450" ctrlrange="0 0.16" />
+    <position name="upper_drawer" joint="upper_drawer_joint" kp="3200" ctrlrange="0 0.26" />
+    <position name="lower_drawer" joint="lower_drawer_joint" kp="3200" ctrlrange="0 0.26" />
+    <position name="knob_temperature" joint="knob_temperature_joint" kp="0.36" ctrlrange="0 4.71239" />
+    <position name="knob_mode" joint="knob_mode_joint" kp="0.36" ctrlrange="0 4.71239" />
+    <position name="knob_timer" joint="knob_timer_joint" kp="0.36" ctrlrange="0 4.71239" />
+  </actuator>
+</mujoco>

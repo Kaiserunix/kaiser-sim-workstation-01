@@ -1,0 +1,62 @@
+{
+  "variant": "v1_nordic_slate",
+  "version": "4.2.0",
+  "tests": {
+    "T1": {
+      "steps": 500,
+      "dt_s": 0.002,
+      "max_penetration_mm": 0.04887096208809394,
+      "max_tilt_deg": 0.0022896830310327847,
+      "max_displacement_mm": 0.048737964502640944,
+      "terminal_speed_m_s": {
+        "prop_ceramic_mug": 4.2597695101822377e-07,
+        "prop_thermal_carafe": 2.8092118393178737e-06,
+        "prop_spice_jar": 7.346004574184603e-07
+      },
+      "passed": true
+    },
+    "T2": {
+      "open_deg": 81.18364745420986,
+      "return_deg": 0.04712911871596893,
+      "passed": true
+    },
+    "T3": {
+      "out_m": 0.1500000047109715,
+      "return_m": 2.3729290788917787e-10,
+      "max_reversal_per_step_m": 9.385685217587591e-11,
+      "peak_speed_m_s": 0.31710881843038247,
+      "passed": true,
+      "door_deg": 79.99999703936079
+    },
+    "T4": {
+      "upper_drawer": {
+        "out_m": 0.2399961673126097,
+        "return_m": 3.832687330212472e-06,
+        "max_reversal_per_step_m": 2.578680949327783e-07,
+        "peak_speed_m_s": 0.4925912161073964,
+        "passed": true
+      },
+      "lower_drawer": {
+        "out_m": 0.2399961673126097,
+        "return_m": 3.832687330212472e-06,
+        "max_reversal_per_step_m": 2.578680949327783e-07,
+        "peak_speed_m_s": 0.4925912161073964,
+        "passed": true
+      },
+      "passed": true
+    },
+    "T5": {
+      "resets": 3,
+      "steps_per_run": 500,
+      "max_state_error": 0.0,
+      "passed": true
+    }
+  },
+  "frames": 3,
+  "knob_angles_rad": {
+    "knob_temperature": 3.799999999999999,
+    "knob_mode": 3.799999999999999,
+    "knob_timer": 3.799999999999999
+  },
+  "full_motion_peak_penetration_mm": 0.04887096208809394
+}

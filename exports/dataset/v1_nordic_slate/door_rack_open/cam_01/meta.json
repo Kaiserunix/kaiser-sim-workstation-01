@@ -1,0 +1,416 @@
+{
+  "variant": "v1_nordic_slate",
+  "state": "door_rack_open",
+  "camera": "cam_01",
+  "resolution": [
+    640,
+    480
+  ],
+  "samples": 32,
+  "K": [
+    [
+      800.0,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      800.0,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_c2w": [
+    [
+      0.8290375471115112,
+      -0.22744421660900116,
+      0.5108482241630554,
+      -1.3026628494262695
+    ],
+    [
+      -0.559192955493927,
+      -0.3371998071670532,
+      0.757363498210907,
+      -1.971276879310608
+    ],
+    [
+      -1.9487377045379617e-08,
+      -0.913545548915863,
+      -0.40673649311065674,
+      1.6071784496307373
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_w2c": [
+    [
+      0.8290375118948939,
+      -0.5591929791015086,
+      -2.4859418361930086e-08,
+      -0.022367783295835084
+    ],
+    [
+      -0.22744419429470672,
+      -0.33719981142051403,
+      -0.9135454964550147,
+      0.5072333404731515
+    ],
+    [
+      0.5108482240672432,
+      0.7573635583072111,
+      -0.4067365008636696,
+      2.8121344137775046
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "qpos": {
+    "oven_door_joint": 1.3962634015954636,
+    "oven_rack_joint": 0.15,
+    "upper_drawer_joint": 0.0,
+    "lower_drawer_joint": 0.0,
+    "knob_temperature_joint": 0.0,
+    "knob_mode_joint": 0.0,
+    "knob_timer_joint": 0.0
+  },
+  "free_poses_wxyz": {
+    "prop_ceramic_mug": [
+      0.152,
+      -0.136,
+      0.8200000000000001,
+      1,
+      0,
+      0,
+      0
+    ],
+    "prop_thermal_carafe": [
+      0.28400000000000003,
+      0.062,
+      0.8200000000000001,
+      1,
+      0,
+      0,
+      0
+    ],
+    "prop_spice_jar": [
+      0.41100000000000003,
+      -0.092,
+      0.8200000000000001,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "axes": "camera right/down/forward, world Z up, pixel centres at (i+.5,j+.5)",
+  "depth": "Euclidean lens-to-surface range, background zero",
+  "normal": "world XYZ, (v+1)*127.5",
+  "segmentation": "Cycles IndexOB, semantic part instance, inclusive xyxy",
+  "instances": [
+    {
+      "class_id": 1,
+      "semantic": "cabinet",
+      "area": 17974,
+      "bbox": [
+        116,
+        181,
+        465,
+        474
+      ]
+    },
+    {
+      "class_id": 2,
+      "semantic": "worktop",
+      "area": 12496,
+      "bbox": [
+        109,
+        116,
+        508,
+        244
+      ]
+    },
+    {
+      "class_id": 3,
+      "semantic": "backsplash",
+      "area": 7698,
+      "bbox": [
+        100,
+        44,
+        393,
+        168
+      ]
+    },
+    {
+      "class_id": 5,
+      "semantic": "upper_drawer",
+      "area": 30571,
+      "bbox": [
+        201,
+        169,
+        501,
+        360
+      ]
+    },
+    {
+      "class_id": 6,
+      "semantic": "lower_drawer",
+      "area": 26080,
+      "bbox": [
+        208,
+        267,
+        491,
+        464
+      ]
+    },
+    {
+      "class_id": 7,
+      "semantic": "upper_pull",
+      "area": 708,
+      "bbox": [
+        326,
+        211,
+        422,
+        243
+      ]
+    },
+    {
+      "class_id": 8,
+      "semantic": "lower_pull",
+      "area": 662,
+      "bbox": [
+        325,
+        314,
+        416,
+        353
+      ]
+    },
+    {
+      "class_id": 10,
+      "semantic": "oven_case",
+      "area": 9681,
+      "bbox": [
+        147,
+        60,
+        341,
+        204
+      ]
+    },
+    {
+      "class_id": 11,
+      "semantic": "liner",
+      "area": 5147,
+      "bbox": [
+        200,
+        89,
+        313,
+        193
+      ]
+    },
+    {
+      "class_id": 12,
+      "semantic": "heater",
+      "area": 455,
+      "bbox": [
+        206,
+        99,
+        275,
+        174
+      ]
+    },
+    {
+      "class_id": 13,
+      "semantic": "fan",
+      "area": 499,
+      "bbox": [
+        206,
+        106,
+        229,
+        136
+      ]
+    },
+    {
+      "class_id": 14,
+      "semantic": "oven_door",
+      "area": 2408,
+      "bbox": [
+        208,
+        168,
+        367,
+        213
+      ]
+    },
+    {
+      "class_id": 15,
+      "semantic": "double_glazing",
+      "area": 1488,
+      "bbox": [
+        225,
+        172,
+        348,
+        200
+      ]
+    },
+    {
+      "class_id": 16,
+      "semantic": "oven_pull",
+      "area": 773,
+      "bbox": [
+        260,
+        189,
+        359,
+        224
+      ]
+    },
+    {
+      "class_id": 17,
+      "semantic": "hinges",
+      "area": 17,
+      "bbox": [
+        207,
+        194,
+        217,
+        203
+      ]
+    },
+    {
+      "class_id": 18,
+      "semantic": "oven_rack",
+      "area": 1497,
+      "bbox": [
+        207,
+        126,
+        337,
+        172
+      ]
+    },
+    {
+      "class_id": 19,
+      "semantic": "oven_tray",
+      "area": 1959,
+      "bbox": [
+        208,
+        139,
+        306,
+        186
+      ]
+    },
+    {
+      "class_id": 20,
+      "semantic": "control_panel",
+      "area": 1683,
+      "bbox": [
+        316,
+        83,
+        343,
+        170
+      ]
+    },
+    {
+      "class_id": 21,
+      "semantic": "temperature",
+      "area": 171,
+      "bbox": [
+        328,
+        110,
+        342,
+        125
+      ]
+    },
+    {
+      "class_id": 22,
+      "semantic": "mode",
+      "area": 167,
+      "bbox": [
+        328,
+        133,
+        341,
+        147
+      ]
+    },
+    {
+      "class_id": 23,
+      "semantic": "timer",
+      "area": 163,
+      "bbox": [
+        328,
+        155,
+        341,
+        169
+      ]
+    },
+    {
+      "class_id": 24,
+      "semantic": "display",
+      "area": 53,
+      "bbox": [
+        327,
+        88,
+        340,
+        103
+      ]
+    },
+    {
+      "class_id": 31,
+      "semantic": "prop_ceramic_mug",
+      "area": 1050,
+      "bbox": [
+        365,
+        131,
+        399,
+        167
+      ]
+    },
+    {
+      "class_id": 32,
+      "semantic": "prop_thermal_carafe",
+      "area": 1981,
+      "bbox": [
+        344,
+        78,
+        399,
+        145
+      ]
+    },
+    {
+      "class_id": 33,
+      "semantic": "prop_spice_jar",
+      "area": 797,
+      "bbox": [
+        423,
+        110,
+        444,
+        149
+      ]
+    }
+  ],
+  "ray_check": {
+    "center": {
+      "pixel": [
+        320,
+        240
+      ],
+      "measured_m": 2.210981279008294,
+      "analytic_m": 2.2109808496329966,
+      "relative_error": 1.942012738873578e-07,
+      "ray_id": 5,
+      "mask_id": 5,
+      "normal_dot": 0.9999999403953552
+    },
+    "sample_count": 166,
+    "max_relative_error": 1.9549134025592004e-06,
+    "id_mismatches": 0,
+    "median_normal_dot": 0.9999999403953552
+  }
+}

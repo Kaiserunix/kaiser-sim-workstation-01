@@ -1,0 +1,1830 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="Kaiser_01">
+  <link name="workstation">
+    <visual name="v3_lab_brushed_workstation_Carbon_elastomer">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Carbon_elastomer.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Carbon_elastomer">
+        <color rgba="0.145710944 0.1561022082 0.1805688341 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Chassis">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Chassis.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Chassis">
+        <color rgba="0.6100734767 0.64127032 0.6686719369 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Composite">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Composite.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Composite">
+        <color rgba="0.3287203189 0.3361191989 0.3583964455 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Edge_alloy">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Edge_alloy.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Edge_alloy">
+        <color rgba="0.8309584595 0.5173016564 0.3398237576 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Flue_steel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Flue_steel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Flue_steel">
+        <color rgba="0.4410308595 0.4714170947 0.5057974489 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Satin_nickel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Satin_nickel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Satin_nickel">
+        <color rgba="0.7672804007 0.7831600606 0.7990665692 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Shell">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Shell.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Shell">
+        <color rgba="0.715862916 0.7395571256 0.7593508099 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Vitreous_enamel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Vitreous_enamel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Vitreous_enamel">
+        <color rgba="0.1081666254 0.1183120562 0.1526318516 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Radiant_element">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Radiant_element.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Radiant_element">
+        <color rgba="1 0.4032933943 0.1595790104 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Ivory_slip">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Ivory_slip.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Ivory_slip">
+        <color rgba="1 0.947401912 0.8549447296 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Quartz">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Quartz.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Quartz">
+        <color rgba="1 0.8509430974 0.6256556766 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Panel_lens">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Panel_lens.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Panel_lens">
+        <color rgba="0.07823115585 0.09809997737 0.1285305852 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_workstation_Amber_LED">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_workstation_Amber_LED.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_workstation_Amber_LED">
+        <color rgba="1 0.7356036438 0.4372445748 1" />
+      </material>
+    </visual>
+    <collision name="workstation_000">
+      <origin xyz="0 0.01 0.047" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_001">
+      <origin xyz="-0.45 -0.224 0.002" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_002">
+      <origin xyz="-0.45 0.224 0.002" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_003">
+      <origin xyz="-0.518 0.014 0.439" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_004">
+      <origin xyz="0.45 -0.224 0.002" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_004.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_005">
+      <origin xyz="0.45 0.224 0.002" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_005.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_006">
+      <origin xyz="0.518 0.014 0.439" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_006.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_007">
+      <origin xyz="0 0.014 0.1" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_007.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_008">
+      <origin xyz="0 0.291 0.449" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_008.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_009">
+      <origin xyz="0 0.005 0.439" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_009.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_010">
+      <origin xyz="0 0.005 0.779" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_010.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_011">
+      <origin xyz="0 0 0.804" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_011.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_012">
+      <origin xyz="0 0.297 0.95" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_012.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_013">
+      <origin xyz="-0.503 0.001 0.575" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_013.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_014">
+      <origin xyz="-0.495 0.001 0.555" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_014.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_015">
+      <origin xyz="-0.495 0.001 0.595" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_015.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_016">
+      <origin xyz="0.503 0.001 0.575" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_016.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_017">
+      <origin xyz="0.495 0.001 0.555" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_017.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_018">
+      <origin xyz="0.495 0.001 0.595" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_018.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_019">
+      <origin xyz="-0.503 0.001 0.225" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_019.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_020">
+      <origin xyz="-0.495 0.001 0.205" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_020.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_021">
+      <origin xyz="-0.495 0.001 0.245" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_021.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_022">
+      <origin xyz="0.503 0.001 0.225" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_022.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_023">
+      <origin xyz="0.495 0.001 0.205" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_023.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_024">
+      <origin xyz="0.495 0.001 0.245" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_024.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_025">
+      <origin xyz="-0.421 -0.128 0.8285" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_025.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_026">
+      <origin xyz="-0.421 0.128 0.8285" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_026.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_027">
+      <origin xyz="-0.053 -0.128 0.8285" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_027.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_028">
+      <origin xyz="-0.053 0.128 0.8285" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_028.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_029">
+      <origin xyz="-0.237 -0.007 0.842" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_029.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_030">
+      <origin xyz="-0.237 -0.175 0.8425" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_030.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_031">
+      <origin xyz="-0.237 -0.007 1.104" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_031.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_032">
+      <origin xyz="-0.237 0.151 0.9725" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_032.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_033">
+      <origin xyz="-0.454 -0.115 0.9725" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_033.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_034">
+      <origin xyz="-0.454 0.139 0.9725" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_034.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_035">
+      <origin xyz="-0.454 0.035 0.8895" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_035.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_036">
+      <origin xyz="-0.454 0.035 1.069" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_036.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_037">
+      <origin xyz="-0.454 0.035 0.9355" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_037.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_038">
+      <origin xyz="-0.454 0.035 0.9465" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_038.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_039">
+      <origin xyz="-0.454 0.035 0.9575" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_039.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_040">
+      <origin xyz="-0.454 0.035 0.9685" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_040.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_041">
+      <origin xyz="-0.454 0.035 0.9795" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_041.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_042">
+      <origin xyz="-0.454 0.035 0.9905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_042.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_043">
+      <origin xyz="-0.454 0.035 1.0015" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_043.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_044">
+      <origin xyz="-0.454 0.035 1.0125" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_044.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_045">
+      <origin xyz="-0.454 0.035 1.0235" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_045.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_046">
+      <origin xyz="-0.454 0.035 1.0345" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_046.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_047">
+      <origin xyz="-0.447 0.035 0.985" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_047.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_048">
+      <origin xyz="-0.02 -0.115 0.9725" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_048.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_049">
+      <origin xyz="-0.02 0.139 0.9725" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_049.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_050">
+      <origin xyz="-0.02 0.035 0.8895" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_050.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_051">
+      <origin xyz="-0.02 0.035 1.069" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_051.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_052">
+      <origin xyz="-0.02 0.035 0.9355" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_052.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_053">
+      <origin xyz="-0.02 0.035 0.9465" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_053.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_054">
+      <origin xyz="-0.02 0.035 0.9575" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_054.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_055">
+      <origin xyz="-0.02 0.035 0.9685" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_055.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_056">
+      <origin xyz="-0.02 0.035 0.9795" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_056.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_057">
+      <origin xyz="-0.02 0.035 0.9905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_057.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_058">
+      <origin xyz="-0.02 0.035 1.0015" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_058.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_059">
+      <origin xyz="-0.02 0.035 1.0125" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_059.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_060">
+      <origin xyz="-0.02 0.035 1.0235" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_060.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_061">
+      <origin xyz="-0.02 0.035 1.0345" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_061.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_062">
+      <origin xyz="-0.027 0.035 0.985" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_062.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_063">
+      <origin xyz="-0.277 -0.011 0.863" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_063.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_064">
+      <origin xyz="-0.277 -0.011 1.089" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_064.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_065">
+      <origin xyz="-0.437 -0.011 0.976" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_065.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_066">
+      <origin xyz="-0.117 -0.011 0.976" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_066.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_067">
+      <origin xyz="-0.277 0.145 0.976" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_067.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_068">
+      <origin xyz="-0.429 -0.014 0.872" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_068.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_069">
+      <origin xyz="-0.429 -0.014 0.954" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_069.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_070">
+      <origin xyz="-0.429 -0.014 0.998" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_070.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_071">
+      <origin xyz="-0.429 -0.014 1.027" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_071.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_072">
+      <origin xyz="-0.125 -0.014 0.872" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_072.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_073">
+      <origin xyz="-0.125 -0.014 0.954" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_073.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_074">
+      <origin xyz="-0.125 -0.014 0.998" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_074.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_075">
+      <origin xyz="-0.125 -0.014 1.027" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_075.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_076">
+      <origin xyz="-0.277 -0.013 0.875" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_076.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_077">
+      <origin xyz="-0.431 -0.013 0.88" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_077.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_078">
+      <origin xyz="-0.277 -0.155 0.88" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_078.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_079">
+      <origin xyz="-0.123 -0.013 0.88" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_079.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_080">
+      <origin xyz="-0.277 0.129 0.88" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_080.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_081">
+      <origin xyz="-0.277 -0.158 0.88" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_081.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_082">
+      <origin xyz="-0.277 0.1345 0.979" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_082.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_083">
+      <origin xyz="-0.414 -0.005 0.898" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_083.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_084">
+      <origin xyz="-0.3815 -0.133 0.898" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_084.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_085">
+      <origin xyz="-0.349 -0.0175 0.898" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_085.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_086">
+      <origin xyz="-0.313 0.098 0.898" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_086.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_087">
+      <origin xyz="-0.277 -0.0175 0.898" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_087.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_088">
+      <origin xyz="-0.241 -0.133 0.898" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_088.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_089">
+      <origin xyz="-0.205 -0.0175 0.898" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_089.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_090">
+      <origin xyz="-0.173 0.098 0.898" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_090.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_091">
+      <origin xyz="-0.141 0.1105 0.898" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_091.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_092">
+      <origin xyz="-0.414 -0.005 1.064" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_092.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_093">
+      <origin xyz="-0.3815 -0.133 1.064" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_093.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_094">
+      <origin xyz="-0.349 -0.0175 1.064" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_094.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_095">
+      <origin xyz="-0.313 0.098 1.064" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_095.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_096">
+      <origin xyz="-0.277 -0.0175 1.064" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_096.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_097">
+      <origin xyz="-0.241 -0.133 1.064" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_097.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_098">
+      <origin xyz="-0.205 -0.0175 1.064" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_098.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_099">
+      <origin xyz="-0.173 0.098 1.064" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_099.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_100">
+      <origin xyz="-0.141 0.1105 1.064" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_100.obj" />
+      </geometry>
+    </collision>
+    <collision name="workstation_101">
+      <origin xyz="-0.062 -0.181 0.9805" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_workstation_101.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="oven_door">
+    <inertial>
+      <origin xyz="0 -0.005 0.129" />
+      <mass value="1.56" />
+      <inertia ixx="0.032" iyy="0.048" izz="0.018" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="v3_lab_brushed_oven_door_Shell">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_oven_door_Shell.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_oven_door_Shell">
+        <color rgba="0.715862916 0.7395571256 0.7593508099 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_oven_door_Edge_alloy">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_oven_door_Edge_alloy.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_oven_door_Edge_alloy">
+        <color rgba="0.8309584595 0.5173016564 0.3398237576 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_oven_door_Low_iron_glass">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_oven_door_Low_iron_glass.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_oven_door_Low_iron_glass">
+        <color rgba="0.9352978938 0.9797419774 0.9918926618 0.23" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_oven_door_Flue_steel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_oven_door_Flue_steel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_oven_door_Flue_steel">
+        <color rgba="0.4410308595 0.4714170947 0.5057974489 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_oven_door_Carbon_elastomer">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_oven_door_Carbon_elastomer.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_oven_door_Carbon_elastomer">
+        <color rgba="0.145710944 0.1561022082 0.1805688341 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_oven_door_Satin_nickel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_oven_door_Satin_nickel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_oven_door_Satin_nickel">
+        <color rgba="0.7672804007 0.7831600606 0.7990665692 1" />
+      </material>
+    </visual>
+    <collision name="oven_door_000">
+      <origin xyz="-0.1585 0 0.1205" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_door_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_door_001">
+      <origin xyz="0 0 0.0125" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_door_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_door_002">
+      <origin xyz="0.1585 0 0.1205" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_door_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_door_003">
+      <origin xyz="0 0 0.2285" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_door_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_door_004">
+      <origin xyz="0 0.007 0.1205" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_door_004.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_door_005">
+      <origin xyz="0 -0.008 0.1205" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_door_005.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_door_006">
+      <origin xyz="0 -0.041 0.227" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_door_006.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_door_007">
+      <origin xyz="-0.129 -0.022 0.227" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_door_007.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_door_008">
+      <origin xyz="0.129 -0.022 0.227" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_door_008.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="oven_door_joint" type="revolute">
+    <parent link="workstation" />
+    <child link="oven_door" />
+    <origin xyz="-0.277 -0.183 0.86" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.43" effort="30" velocity="4" />
+    <dynamics damping="3.5" />
+  </joint>
+  <link name="oven_rack">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="0.46" />
+      <inertia ixx="0.003" iyy="0.004" izz="0.007" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="v3_lab_brushed_oven_rack_Satin_nickel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_oven_rack_Satin_nickel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_oven_rack_Satin_nickel">
+        <color rgba="0.7672804007 0.7831600606 0.7990665692 1" />
+      </material>
+    </visual>
+    <collision name="oven_rack_000">
+      <origin xyz="-0.152 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_001">
+      <origin xyz="0 -0.138 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_002">
+      <origin xyz="0.152 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_003">
+      <origin xyz="0 0.138 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_004">
+      <origin xyz="-0.14 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_004.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_005">
+      <origin xyz="-0.126 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_005.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_006">
+      <origin xyz="-0.112 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_006.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_007">
+      <origin xyz="-0.098 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_007.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_008">
+      <origin xyz="-0.084 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_008.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_009">
+      <origin xyz="-0.07 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_009.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_010">
+      <origin xyz="-0.056 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_010.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_011">
+      <origin xyz="-0.042 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_011.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_012">
+      <origin xyz="-0.028 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_012.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_013">
+      <origin xyz="-0.014 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_013.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_014">
+      <origin xyz="0 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_014.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_015">
+      <origin xyz="0.014 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_015.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_016">
+      <origin xyz="0.028 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_016.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_017">
+      <origin xyz="0.042 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_017.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_018">
+      <origin xyz="0.056 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_018.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_019">
+      <origin xyz="0.07 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_019.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_020">
+      <origin xyz="0.084 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_020.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_021">
+      <origin xyz="0.098 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_021.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_022">
+      <origin xyz="0.112 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_022.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_023">
+      <origin xyz="0.126 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_023.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_024">
+      <origin xyz="0.14 0 0.003300003052" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_024.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_025">
+      <origin xyz="-0.152 0 0.044" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_025.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_026">
+      <origin xyz="0 -0.138 0.044" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_026.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_027">
+      <origin xyz="0.152 0 0.044" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_027.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_028">
+      <origin xyz="0 0.138 0.044" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_028.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_029">
+      <origin xyz="-0.14 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_029.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_030">
+      <origin xyz="-0.126 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_030.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_031">
+      <origin xyz="-0.112 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_031.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_032">
+      <origin xyz="-0.098 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_032.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_033">
+      <origin xyz="-0.084 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_033.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_034">
+      <origin xyz="-0.07 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_034.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_035">
+      <origin xyz="-0.056 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_035.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_036">
+      <origin xyz="-0.042 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_036.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_037">
+      <origin xyz="-0.028 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_037.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_038">
+      <origin xyz="-0.014 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_038.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_039">
+      <origin xyz="0 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_039.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_040">
+      <origin xyz="0.014 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_040.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_041">
+      <origin xyz="0.028 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_041.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_042">
+      <origin xyz="0.042 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_042.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_043">
+      <origin xyz="0.056 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_043.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_044">
+      <origin xyz="0.07 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_044.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_045">
+      <origin xyz="0.084 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_045.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_046">
+      <origin xyz="0.098 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_046.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_047">
+      <origin xyz="0.112 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_047.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_048">
+      <origin xyz="0.126 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_048.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_049">
+      <origin xyz="0.14 0 0.04730000305" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_049.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_050">
+      <origin xyz="-0.143 -0.138 0.022" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_050.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_051">
+      <origin xyz="-0.143 0.138 0.022" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_051.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_052">
+      <origin xyz="0.143 -0.138 0.022" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_052.obj" />
+      </geometry>
+    </collision>
+    <collision name="oven_rack_053">
+      <origin xyz="0.143 0.138 0.022" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_oven_rack_053.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="oven_rack_joint" type="prismatic">
+    <parent link="workstation" />
+    <child link="oven_rack" />
+    <origin xyz="-0.277 -0.018 0.958" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.16" effort="400" velocity="1.5" />
+    <dynamics damping="29" />
+  </joint>
+  <link name="upper_drawer">
+    <inertial>
+      <origin xyz="0 0.186 -0.03" />
+      <mass value="10" />
+      <inertia ixx="0.54" iyy="1.01" izz="1.36" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="v3_lab_brushed_upper_drawer_Satin_nickel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_upper_drawer_Satin_nickel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_upper_drawer_Satin_nickel">
+        <color rgba="0.7672804007 0.7831600606 0.7990665692 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_upper_drawer_Carbon_elastomer">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_upper_drawer_Carbon_elastomer.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_upper_drawer_Carbon_elastomer">
+        <color rgba="0.145710944 0.1561022082 0.1805688341 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_upper_drawer_Chassis">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_upper_drawer_Chassis.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_upper_drawer_Chassis">
+        <color rgba="0.6100734767 0.64127032 0.6686719369 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_upper_drawer_Apron">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_upper_drawer_Apron.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_upper_drawer_Apron">
+        <color rgba="0.7553886028 0.791109966 0.8110138401 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_upper_drawer_Flue_steel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_upper_drawer_Flue_steel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_upper_drawer_Flue_steel">
+        <color rgba="0.4410308595 0.4714170947 0.5057974489 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_upper_drawer_Edge_alloy">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_upper_drawer_Edge_alloy.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_upper_drawer_Edge_alloy">
+        <color rgba="0.8309584595 0.5173016564 0.3398237576 1" />
+      </material>
+    </visual>
+    <collision name="upper_drawer_000">
+      <origin xyz="-0.491 0.27 -0.035" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_001">
+      <origin xyz="0.491 0.27 -0.035" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_002">
+      <origin xyz="0 0.266 -0.127" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_003">
+      <origin xyz="-0.477 0.266 -0.005" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_004">
+      <origin xyz="0.477 0.266 -0.005" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_004.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_005">
+      <origin xyz="0 0.008 -0.005" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_005.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_006">
+      <origin xyz="0 0.524 -0.005" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_006.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_007">
+      <origin xyz="0 -0.0115 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_007.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_008">
+      <origin xyz="-0.478 -0.025 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_008.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_009">
+      <origin xyz="0.478 -0.025 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_009.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_010">
+      <origin xyz="0 -0.056 0.105" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_010.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_011">
+      <origin xyz="-0.147 -0.03625 0.105" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_011.obj" />
+      </geometry>
+    </collision>
+    <collision name="upper_drawer_012">
+      <origin xyz="0.147 -0.03625 0.105" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_upper_drawer_012.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="upper_drawer_joint" type="prismatic">
+    <parent link="workstation" />
+    <child link="upper_drawer" />
+    <origin xyz="0 -0.275 0.61" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.26" effort="400" velocity="1.5" />
+    <dynamics damping="350" />
+  </joint>
+  <link name="lower_drawer">
+    <inertial>
+      <origin xyz="0 0.186 -0.03" />
+      <mass value="10" />
+      <inertia ixx="0.54" iyy="1.01" izz="1.36" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="v3_lab_brushed_lower_drawer_Satin_nickel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_lower_drawer_Satin_nickel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_lower_drawer_Satin_nickel">
+        <color rgba="0.7672804007 0.7831600606 0.7990665692 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_lower_drawer_Carbon_elastomer">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_lower_drawer_Carbon_elastomer.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_lower_drawer_Carbon_elastomer">
+        <color rgba="0.145710944 0.1561022082 0.1805688341 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_lower_drawer_Chassis">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_lower_drawer_Chassis.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_lower_drawer_Chassis">
+        <color rgba="0.6100734767 0.64127032 0.6686719369 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_lower_drawer_Apron">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_lower_drawer_Apron.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_lower_drawer_Apron">
+        <color rgba="0.7553886028 0.791109966 0.8110138401 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_lower_drawer_Flue_steel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_lower_drawer_Flue_steel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_lower_drawer_Flue_steel">
+        <color rgba="0.4410308595 0.4714170947 0.5057974489 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_lower_drawer_Edge_alloy">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_lower_drawer_Edge_alloy.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_lower_drawer_Edge_alloy">
+        <color rgba="0.8309584595 0.5173016564 0.3398237576 1" />
+      </material>
+    </visual>
+    <collision name="lower_drawer_000">
+      <origin xyz="-0.491 0.27 -0.035" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_001">
+      <origin xyz="0.491 0.27 -0.035" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_002">
+      <origin xyz="0 0.266 -0.127" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_003">
+      <origin xyz="-0.477 0.266 -0.005" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_004">
+      <origin xyz="0.477 0.266 -0.005" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_004.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_005">
+      <origin xyz="0 0.008 -0.005" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_005.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_006">
+      <origin xyz="0 0.524 -0.005" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_006.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_007">
+      <origin xyz="0 -0.0115 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_007.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_008">
+      <origin xyz="-0.478 -0.025 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_008.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_009">
+      <origin xyz="0.478 -0.025 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_009.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_010">
+      <origin xyz="0 -0.056 0.105" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_010.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_011">
+      <origin xyz="-0.147 -0.03625 0.105" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_011.obj" />
+      </geometry>
+    </collision>
+    <collision name="lower_drawer_012">
+      <origin xyz="0.147 -0.03625 0.105" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_lower_drawer_012.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lower_drawer_joint" type="prismatic">
+    <parent link="workstation" />
+    <child link="lower_drawer" />
+    <origin xyz="0 -0.275 0.26" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.26" effort="400" velocity="1.5" />
+    <dynamics damping="350" />
+  </joint>
+  <link name="knob_temperature">
+    <inertial>
+      <origin xyz="0 -0.009 0" />
+      <mass value="0.078" />
+      <inertia ixx="1.4e-05" iyy="1.8e-05" izz="1.4e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="v3_lab_brushed_knob_temperature_Edge_alloy">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_knob_temperature_Edge_alloy.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_knob_temperature_Edge_alloy">
+        <color rgba="0.8309584595 0.5173016564 0.3398237576 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_knob_temperature_Satin_nickel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_knob_temperature_Satin_nickel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_knob_temperature_Satin_nickel">
+        <color rgba="0.7672804007 0.7831600606 0.7990665692 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_knob_temperature_Amber_LED">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_knob_temperature_Amber_LED.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_knob_temperature_Amber_LED">
+        <color rgba="1 0.7356036438 0.4372445748 1" />
+      </material>
+    </visual>
+    <collision name="knob_temperature_000">
+      <origin xyz="0 -0.021 0" rpy="1.570796327 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_knob_temperature_000.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="knob_temperature_joint" type="revolute">
+    <parent link="workstation" />
+    <child link="knob_temperature" />
+    <origin xyz="-0.062 -0.188 1.016" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="4.71239" effort="30" velocity="4" />
+    <dynamics damping="0.006" />
+  </joint>
+  <link name="knob_mode">
+    <inertial>
+      <origin xyz="0 -0.009 0" />
+      <mass value="0.078" />
+      <inertia ixx="1.4e-05" iyy="1.8e-05" izz="1.4e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="v3_lab_brushed_knob_mode_Edge_alloy">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_knob_mode_Edge_alloy.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_knob_mode_Edge_alloy">
+        <color rgba="0.8309584595 0.5173016564 0.3398237576 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_knob_mode_Satin_nickel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_knob_mode_Satin_nickel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_knob_mode_Satin_nickel">
+        <color rgba="0.7672804007 0.7831600606 0.7990665692 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_knob_mode_Amber_LED">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_knob_mode_Amber_LED.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_knob_mode_Amber_LED">
+        <color rgba="1 0.7356036438 0.4372445748 1" />
+      </material>
+    </visual>
+    <collision name="knob_mode_000">
+      <origin xyz="0 -0.021 0" rpy="1.570796327 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_knob_mode_000.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="knob_mode_joint" type="revolute">
+    <parent link="workstation" />
+    <child link="knob_mode" />
+    <origin xyz="-0.062 -0.188 0.951" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="4.71239" effort="30" velocity="4" />
+    <dynamics damping="0.006" />
+  </joint>
+  <link name="knob_timer">
+    <inertial>
+      <origin xyz="0 -0.009 0" />
+      <mass value="0.078" />
+      <inertia ixx="1.4e-05" iyy="1.8e-05" izz="1.4e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="v3_lab_brushed_knob_timer_Edge_alloy">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_knob_timer_Edge_alloy.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_knob_timer_Edge_alloy">
+        <color rgba="0.8309584595 0.5173016564 0.3398237576 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_knob_timer_Satin_nickel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_knob_timer_Satin_nickel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_knob_timer_Satin_nickel">
+        <color rgba="0.7672804007 0.7831600606 0.7990665692 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_knob_timer_Amber_LED">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_knob_timer_Amber_LED.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_knob_timer_Amber_LED">
+        <color rgba="1 0.7356036438 0.4372445748 1" />
+      </material>
+    </visual>
+    <collision name="knob_timer_000">
+      <origin xyz="0 -0.021 0" rpy="1.570796327 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_knob_timer_000.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="knob_timer_joint" type="revolute">
+    <parent link="workstation" />
+    <child link="knob_timer" />
+    <origin xyz="-0.062 -0.188 0.886" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="4.71239" effort="30" velocity="4" />
+    <dynamics damping="0.006" />
+  </joint>
+  <link name="prop_ceramic_mug">
+    <inertial>
+      <origin xyz="0.006079971832 7.86510863e-12 0.03964859336" />
+      <mass value="0.30163265437241865" />
+      <inertia ixx="0.00044937920858216534" iyy="0.0005561665752521126" izz="0.00046749179722030784" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="v3_lab_brushed_prop_ceramic_mug_Stoneware">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_prop_ceramic_mug_Stoneware.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_prop_ceramic_mug_Stoneware">
+        <color rgba="0.149168051 0.3361191989 0.7514280983 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_prop_ceramic_mug_Ivory_slip">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_prop_ceramic_mug_Ivory_slip.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_prop_ceramic_mug_Ivory_slip">
+        <color rgba="1 0.947401912 0.8549447296 1" />
+      </material>
+    </visual>
+    <collision name="prop_ceramic_mug_000">
+      <origin xyz="0 0 0.048" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_ceramic_mug_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_ceramic_mug_001">
+      <origin xyz="0.054 0 0.022" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_ceramic_mug_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_ceramic_mug_002">
+      <origin xyz="0.054 0 0.076" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_ceramic_mug_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_ceramic_mug_003">
+      <origin xyz="0.072 0 0.054" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_ceramic_mug_003.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="prop_ceramic_mug_joint" type="floating">
+    <parent link="workstation" />
+    <child link="prop_ceramic_mug" />
+    <origin xyz="0.152 -0.136 0.82" />
+  </joint>
+  <link name="prop_thermal_carafe">
+    <inertial>
+      <origin xyz="-0.004020852128 9.581727012e-12 0.08740552266" />
+      <mass value="0.641887498117207" />
+      <inertia ixx="0.003144634359450382" iyy="0.0043143601203706455" izz="0.0022267594866874343" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="v3_lab_brushed_prop_thermal_carafe_Satin_nickel">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_prop_thermal_carafe_Satin_nickel.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_prop_thermal_carafe_Satin_nickel">
+        <color rgba="0.7672804007 0.7831600606 0.7990665692 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_prop_thermal_carafe_Carbon_elastomer">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_prop_thermal_carafe_Carbon_elastomer.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_prop_thermal_carafe_Carbon_elastomer">
+        <color rgba="0.145710944 0.1561022082 0.1805688341 1" />
+      </material>
+    </visual>
+    <collision name="prop_thermal_carafe_000">
+      <origin xyz="0 0 0.024" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_001">
+      <origin xyz="0 0 0.104" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_002">
+      <origin xyz="0 0 0.177" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_003">
+      <origin xyz="0.043 0 0.202" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_004">
+      <origin xyz="0.092 0 0.112" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_004.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_005">
+      <origin xyz="0.068 0 0.047" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_005.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_006">
+      <origin xyz="0.068 0 0.18" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_006.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_007">
+      <origin xyz="-0.068 0 0.041" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_007.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_008">
+      <origin xyz="-0.09 0 0.057" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_008.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_009">
+      <origin xyz="-0.098 0 0.081" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_009.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_010">
+      <origin xyz="-0.102 0 0.106" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_010.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_011">
+      <origin xyz="-0.107 0 0.131" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_011.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_012">
+      <origin xyz="-0.116 0 0.154" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_012.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_thermal_carafe_013">
+      <origin xyz="-0.136 0 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_thermal_carafe_013.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="prop_thermal_carafe_joint" type="floating">
+    <parent link="workstation" />
+    <child link="prop_thermal_carafe" />
+    <origin xyz="0.284 0.062 0.82" />
+  </joint>
+  <link name="prop_spice_jar">
+    <inertial>
+      <origin xyz="9.448997283e-07 5.458856704e-08 0.04678709211" />
+      <mass value="0.31258174032367614" />
+      <inertia ixx="0.0004892636461839307" iyy="0.000489286326870074" izz="0.0002264604312455326" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="v3_lab_brushed_prop_spice_jar_Low_iron_glass">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_prop_spice_jar_Low_iron_glass.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_prop_spice_jar_Low_iron_glass">
+        <color rgba="0.9352978938 0.9797419774 0.9918926618 0.23" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_prop_spice_jar_Oiled_walnut">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_prop_spice_jar_Oiled_walnut.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_prop_spice_jar_Oiled_walnut">
+        <color rgba="0.6922339107 0.4486115374 0.2919392077 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_prop_spice_jar_Carbon_elastomer">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_prop_spice_jar_Carbon_elastomer.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_prop_spice_jar_Carbon_elastomer">
+        <color rgba="0.145710944 0.1561022082 0.1805688341 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_prop_spice_jar_Smoked_paprika">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_prop_spice_jar_Smoked_paprika.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_prop_spice_jar_Smoked_paprika">
+        <color rgba="0.5751355785 0.2374993938 0.1183120562 1" />
+      </material>
+    </visual>
+    <visual name="v3_lab_brushed_prop_spice_jar_Seeds">
+      <geometry>
+        <mesh filename="meshes/visual/v3_lab_brushed_prop_spice_jar_Seeds.obj" />
+      </geometry>
+      <material name="v3_lab_brushed_prop_spice_jar_Seeds">
+        <color rgba="0.9272357818 0.6061830444 0.2736897113 1" />
+      </material>
+    </visual>
+    <collision name="prop_spice_jar_000">
+      <origin xyz="0 0 0.043" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_spice_jar_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="prop_spice_jar_001">
+      <origin xyz="0 0 0.101" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/v3_lab_brushed_prop_spice_jar_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="prop_spice_jar_joint" type="floating">
+    <parent link="workstation" />
+    <child link="prop_spice_jar" />
+    <origin xyz="0.411 -0.092 0.82" />
+  </joint>
+</robot>
